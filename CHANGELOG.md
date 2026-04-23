@@ -16,4 +16,4 @@
 - 無
 
 ### Fixed
-- 無
+- 調整 `.github/pull_request_template.md` 的 changelog 區塊，避免互斥 checkbox 造成符合 policy 的 PR 仍觸發 R-11 失敗
