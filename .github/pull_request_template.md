@@ -1,7 +1,7 @@
 ## Summary
 - [ ] 說明本 PR 做了什麼
 - [ ] 說明為什麼需要這個變更
-- [ ] PR 標題、內文與後續 comment 語言符合 repo 規範（hamanpaul・paulc-arc → zh-tw；arcadyan GitLab → en_US）
+- [ ] PR 標題、內文與後續 comment 語言符合 repo 規範（hamanpaul・paulc-arc → zh-tw；其他 git 主機 → en_US）
 
 ## Issue Link
 - [ ] 若有對應 issue，已用 `Closes #N`（或 Fixes/Resolves）連結，merge 時自動關閉並於 issue 留 cross-reference；無對應 issue 則免（勾此確認已評估）
